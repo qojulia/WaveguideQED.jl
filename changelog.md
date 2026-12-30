@@ -1,4 +1,5 @@
 # Unreleased
+- Require Julia 1.10 or later.
 - `waveguide_evolution` now propagates each time bin with the matrix exponential (Krylov: Lanczos, or Arnoldi for non-Hermitian `H`) instead of an ODE solver (keywords `tol`, `maxiter`, `tstops`, `substeps`, `hermitian`). The Hamiltonian is constant within a bin, so this is exact up to `tol` and faster on all documentation examples (e.g. the GPU example: 5 s instead of 40 s).
 - ODE-solver keywords such as `alg`, `abstol`, and `reltol` are ignored with a warning.
 - `waveguide_montecarlo` moved to a package extension: it is available once `using QuantumOptics` has been run.

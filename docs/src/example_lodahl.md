@@ -112,10 +112,10 @@ axs[3].set_ylabel("\$C^{LR}\$ \n t2 [a.u]")
 axs[3].set_xlabel("t1 [a.u]")
 axs[6].set_xlabel("t1 [a.u]")
 plt.tight_layout()
-plt.savefig("lodahl_fig3.svg") #hide
+plt.savefig("example_lodahl_fig3.svg") #hide
 nothing #hide
 ```
-![lodahl](lodahl_fig3.svg)
+![lodahl](example_lodahl_fig3.svg)
 
 If we consider the single photon state, we can also visualize the temporal evolution as:
 
